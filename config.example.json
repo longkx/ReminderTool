@@ -1,0 +1,9 @@
+{
+  "notify_mode": "popup",
+  "sound_enabled": true,
+  "popup_style": "card",
+  "popup_position": "bottom_right",
+  "popup_topmost": true,
+  "snooze_minutes": 5,
+  "reminders": []
+}

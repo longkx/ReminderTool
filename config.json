@@ -1,0 +1,42 @@
+{
+  "notify_mode": "popup",
+  "sound_enabled": true,
+  "popup_style": "card",
+  "popup_position": "bottom_right",
+  "popup_topmost": true,
+  "snooze_minutes": 5,
+  "reminders": [
+    {
+      "id": "4cd1b30a3432",
+      "title": "每周一订馒头",
+      "rtype": "weekly",
+      "note": "",
+      "time": "09:00",
+      "date": "",
+      "days": [
+        1
+      ],
+      "day_of_month": 1,
+      "last_of_month": false,
+      "enabled": true,
+      "created_at": "2026-12-11T16:29:34",
+      "last_fired": "",
+      "snooze_until": ""
+    },
+    {
+      "id": "9011f5ba8381",
+      "title": "中午起床",
+      "rtype": "once",
+      "note": "",
+      "time": "14:00",
+      "date": "2026-12-14",
+      "days": [],
+      "day_of_month": 1,
+      "last_of_month": false,
+      "enabled": true,
+      "created_at": "2026-12-14T08:35:55",
+      "last_fired": "",
+      "snooze_until": ""
+    }
+  ]
+}

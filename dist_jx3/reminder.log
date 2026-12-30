@@ -61,3 +61,6 @@
 2026-12-25 16:39:52,746 [INFO] reminder: 提醒小工具启动，数据目录: C:\work\MoBuddy\ReminderTool\dist_jx3
 2026-12-25 16:39:52,749 [INFO] reminder: 节假日缓存已加载 73 个日期，后台检查更新
 2026-12-25 16:39:53,165 [INFO] monitor: 提醒调度线程已启动
+2026-12-28 08:42:44,335 [INFO] reminder: 提醒小工具启动，数据目录: C:\work\MoBuddy\ReminderTool\dist_jx3
+2026-12-28 08:42:44,338 [INFO] reminder: 节假日缓存已加载 73 个日期，后台检查更新
+2026-12-28 08:42:44,838 [INFO] monitor: 提醒调度线程已启动
